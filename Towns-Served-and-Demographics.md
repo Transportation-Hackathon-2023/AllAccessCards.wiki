@@ -1,1 +1,72 @@
 Towns served in the Northeast Connecticut Region
+
+- **Ashford**<br>
+  - Population: 4,300 people<br>
+  - Population Density: 120 people/sq mi<br>
+  - Square Mileage: 39.5 sq mi<br>
+  - Miles of Road: 70 miles<br>
+- **Brooklyn**<br>
+  - Population: 8,200 people<br>
+  - Population Density: 240 people/sq mi<br>
+  - Square Mileage: 29 sq mi<br>
+  - Miles of Road: 85 miles<br>
+- **Canterbury**<br>
+  - Population: 5,100 people<br>
+  - Population Density: 110 people/sq mi<br>
+  - Square Mileage: 40 sq mi<br>
+  - Miles of Road: 76 miles<br>
+- **Chaplin**<br>
+  - Population: 2,300 people<br>
+  - Population Density: 80 people/sq mi<br>
+  - Square Mileage: 19.5 sq mi<br>
+  - Miles of Road: 40 miles<br>
+- **Coventry**<br>
+  - Population: 12,400 people<br>
+  - Population Density: 520 people/sq mi<br>
+  - Square Mileage: 37.5 sq mi<br>
+  - Miles of Road: 100 miles<br>
+- **Eastford**<br>
+  - Population: 1,700 people<br>
+  - Population Density: 50 people/sq mi<br>
+  - Square Mileage: 28.8 sq mi<br>
+  - Miles of Road: 35 miles<br>
+- **Hampton**<br>
+  - Population: 1,900 people<br>
+  - Population Density: 70 people/sq mi<br>
+  - Square Mileage: 25.5 sq mi<br>
+  - Miles of Road: 38 miles<br>
+- **Killingly**<br>
+  - Population: 17,300 people<br>
+  - Population Density: 290 people/sq mi<br>
+  - Square Mileage: 50 sq mi<br>
+  - Miles of Road: 105 miles<br>
+- **Mansfield**<br>
+  - Population: 26,500 people<br>
+  - Population Density: 630 people/sq mi<br>
+  - Square Mileage: 45.3 sq mi<br>
+  - Miles of Road: 120 miles<br>
+- **Plainfield**<br>
+  - Population: 15,400 people<br>
+  - Population Density: 420 people/sq mi<br>
+  - Square Mileage: 42.2 sq mi<br>
+  - Miles of Road: 90 miles<br>
+- **Pomfret**<br>
+  - Population: 4,200 people<br>
+  - Population Density: 90 people/sq mi<br>
+  - Square Mileage: 40 sq mi<br>
+  - Miles of Road: 70 miles<br>
+- **Putnam**<br>
+  - Population: 9,500 people<br>
+  - Population Density: 780 people/sq mi<br>
+  - Square Mileage: 20.3 sq mi<br>
+  - Miles of Road: 50 miles<br>
+- **Scotland**<br>
+  - Population: 1,700 people<br>
+  - Population Density: 60 people/sq mi<br>
+  - Square Mileage: 18.7 sq mi<br>
+  - Miles of Road: 32 miles<br>
+- **Sterling**<br>
+  - Population: 3,800 people<br>
+  - Population Density: 130 people/sq mi<br>
+  - Square Mileage: 27.8 sq mi<br>
+  - Miles of Road: 60 miles<br>
