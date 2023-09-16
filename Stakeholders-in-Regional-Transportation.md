@@ -1,46 +1,46 @@
 ## Health Providers
-Day Kimball Hospital in Putnam
-Naugchaug Hospital in Mansfield
-Generations Family Health Agency
-Windham Hospital an affiliate of Hartford HealthCare
-Hartford HealthCare Local Provider Offices
-Veteran Affairs
+Day Kimball Hospital in Putnam <br>
+Naugchaug Hospital in Mansfield <br>
+Generations Family Health Agency <br>
+Windham Hospital an affiliate of Hartford HealthCare <br>
+Hartford HealthCare Local Provider Offices <br>
+Veteran Affairs <br>
 
-## Nonprofits/Emergency Shelters
-Windham No Freeze Project
-Holy Family Home And Shelter
-Shelter For Homeless Families
-Access Agency - Access Emergency Shelter
-Housing Authorities
-Killingly CT Housing Authority
-Brooklyn CT Housing Authority
-Ashford Housing Authority
-Putnam CT Housing Authority
-United Services
+## Nonprofits/Emergency Shelters <br>
+Windham No Freeze Project <br>
+Holy Family Home And Shelter <br>
+Shelter For Homeless Families <br>
+Access Agency - Access Emergency Shelter <br>
+Housing Authorities <br>
+Killingly CT Housing Authority <br>
+Brooklyn CT Housing Authority <br>
+Ashford Housing Authority <br>
+Putnam CT Housing Authority <br>
+United Services <br>
 
 ## Social Services Agencies
-Access Agency
-Generations Family Health Agency
-Community Health Resources
-Perception House
-Connecticut Department of Social Services (DSS) - Local Office
+Access Agency <br>
+Generations Family Health Agency <br>
+Community Health Resources <br>
+Perception House <br>
+Connecticut Department of Social Services (DSS) - Local Office <br>
 
 ## Transportation Providers
 
 ### Local Providers
-EASTCONN
-Halo Transportation
-Mercy Transportation - Sprague
-Quiet Corner Transportation - 
-Northeast Connecticut Transit District
-Windham Region Transit District
-ACE Transportation
+EASTCONN <br>
+Halo Transportation <br>
+Mercy Transportation - Sprague <br>
+Quiet Corner Transportation <br> 
+Northeast Connecticut Transit District <br>
+Windham Region Transit District <br>
+ACE Transportation <br>
 
 ### Nationwide Providers
-Uber and Uber Health
-Lyft
+Uber and Uber Health <br>
+Lyft <br>
 
 ### Edge Transportation Providers to Northeastern Connecticut
-Norwich Cab in Norwich
-Curtain in Norwich
-Yellow Cab in New London
+Norwich Cab in Norwich <br>
+Curtain in Norwich <br>
+Yellow Cab in New London <br>
