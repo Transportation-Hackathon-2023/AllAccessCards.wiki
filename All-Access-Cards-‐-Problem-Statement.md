@@ -12,5 +12,5 @@ Poor transit options can impact punctuality and job opportunities, particularly 
 ### Legal Consequences: 
 Limited access to timely and affordable transit can contribute to individuals missing court dates and subsequent conse.
 
-**Geographic Focus**
-The challenges are particularly acute in the [Northeast region of Connecticut](https://en.wikipedia.org/wiki/Northeastern_Connecticut_Planning_Region,_Connecticut), an area with its own unique social and economic factors that exacerbate the problem.
+### Geographic Focus:
+For this exercise challenges are particularly acute in the [Northeast region of Connecticut](https://en.wikipedia.org/wiki/Northeastern_Connecticut_Planning_Region,_Connecticut), an area with its own unique social and economic factors that exacerbate the problem.
