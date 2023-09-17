@@ -13,6 +13,7 @@ Single mother of special needs child needs to get to the specialist at the hospi
 ## Community Member 4
 Older adult (**59- not eligible for Municipality provided Dial-A-Ride until age 60 years**) needs transportation to dialysis 3x/week given new diagnosis and is not eligible for Medicaid. Client is low income. Client can transfer into a car on the way to medical however due to fatigue after treatment patient requires assistance with transfers and thus in need of a w/c car on the return trip home.
  
-## Community Member 5: Young adult, 23 years old, still in college needs to get groceries after school. Client is able to use UPASS to get to school, but the bus line doesn’t run to the grocery store.
+### Community Member 5: 
+Young adult, 23 years old, still in college needs to get groceries after school. Client is able to use UPASS to get to school, but the bus line doesn’t run to the grocery store.
 
 
