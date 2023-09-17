@@ -1,6 +1,6 @@
 # Problem Statement 
 
-Addressing the inefficiency in last-mile transportation poses a significant challenge in the 16 Northeast Connecticut townships. "Last Mile" refers to the logistical gap in getting riders from their place of residence to public transport hubs, and from the terminal stops of public transportation to their ultimate destinations, and vice versa. Current systems in place create both a time and financial drain on riders, transit providers, healthcare providers, the judicial system, and more.
+Addressing the inefficiency in last-mile transportation poses a significant challenge in the 16 Northeast Connecticut townships. "Last Mile" refers to the logistical gap in getting riders from their place of residence to public transport hubs, and from the terminal stops of public transportation to their ultimate destinations, and vice versa. Additionally, the current costing structure for the various regions vary greatly in terms of cost, procurement methods, and availability. Current systems in place create both a time and financial drain on riders, transit providers, healthcare providers, the judicial system, and more.
 
 ## Associated Costs
 This isn't just a matter of inconvenience; it's a multidimensional problem with broader implications:
